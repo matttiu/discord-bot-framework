@@ -17,6 +17,6 @@
     "express": "^4.18.2"
   },
   "keywords": ["discord", "bot", "framework", "learning"],
-  "author": "Your Name",
+  "author": "matttiu",
   "license": "MIT"
 }
